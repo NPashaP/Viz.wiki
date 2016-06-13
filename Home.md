@@ -3,7 +3,42 @@
 
 
 ### biPartite
-The biPartite visualization is an extension of bar charts in the sense that it allows visualization of a metric by two variables. The visualization shows the uni-variate frequencies (the two parts) and also the bi-variate frequencies (the edges between the parts. Hovering over any of the parts transitions the graph by filtering on that part.
+The biPartite visualization is an extension of bar charts in the sense that it allows visualization of a metric by two variables. The visualization shows the uni-variate metrics (the two parts) and also the bi-variate metrics (the edges between the parts. Hovering over any of the parts transitions the graph by filtering on that part.
 
 #### bP.data
+Used to set the data.
+
+#### bP.fill
+function returning the color to be used for filling.
+
+#### bP.keyPrimary
+Function for the primary part.
+
+#### bP.keySecondary
+Function for the secondary part.
+
+#### bP.Value
+Function for the metric.
+
+#### bP.width
+The width of the chart.
+
+#### bP.height
+The height of the chart
+
+#### bP.barSize
+The size of the bars.
+
+#### bP.min
+The min height/width of each bar.
+
+#### bP.orient
+The orientation of the chart.
+
+#### bP.pad
+Padding between bars.
+
+#### bP.duration
+The duration for the transition on hover.
+
  
