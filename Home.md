@@ -41,4 +41,14 @@ Padding between bars.
 #### bP.duration
 The duration for the transition on hover.
 
- 
+#### bP.edgeOpacity
+The opacity level for the edges.
+
+#### bP.bars
+Function that returns the mainBars, subBars, and edges used to draw the parts and edges.
+
+#### bP.mouseover
+The mouseover function used to transition on hover.
+
+#### bP.mouseout
+The mouseout function used to transition when mouse exits.
