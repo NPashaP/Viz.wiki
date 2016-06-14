@@ -17,6 +17,8 @@ Method to set or get the function for determining the fill color of each edge.
         .data([['x','A',5],['x'.'B',6]])
         .fill(function(d){ return {'x':'red','y':'blue'}[d.primary];))
 
+The fill function will be passed an object ```{primary:,secondary:,...}``` to return a color for it.
+
 #### bP.keyPrimary
 Function for the primary part.
 
