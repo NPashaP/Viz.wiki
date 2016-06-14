@@ -8,12 +8,12 @@ The biPartite visualization is an extension of bar charts in the sense that it a
 #### bP.data
 Method to get or set the the data which should be an array of array's or an array of objects. When called with no argument the method returns the data already set.  
 
-    var myBp = dviz.bP().data([['x','A',5],['x'.'B',6]])
+    var myBp = viz.bP().data([['x','A',5],['x'.'B',6]])
 
 #### bP.fill
 Method to set or get the function for determining the fill color of each edge.
 
-    var myBp = dviz.bP()
+    var myBp = viz.bP()
         .data([['x','A',5],['y'.'B',6]])
         .fill(function(d){ return {'x':'red','y':'blue'}[d.primary];))
 
@@ -22,7 +22,7 @@ The fill function will be passed an object ```{primary:,secondary:,...}``` to re
 #### bP.keyPrimary
 Method to set or get the function for the primary part for each member of the data array.
 
-    var myBp = dviz.bP()
+    var myBp = viz.bP()
         .data([['x','A',5],['x'.'B',6]])
         .keyPrimary(function(d){ return d[1]})
 
@@ -33,7 +33,7 @@ The primary part will be the left part for vertical orientation and top part for
 #### bP.keySecondary
 Method to set or get the function for the secondary part for each member of the data array.
 
-    var myBp = dviz.bP()
+    var myBp = viz.bP()
         .data([['x','A',5],['x'.'B',6]])
         .keySecondary(function(d){ return d[0]})
 
@@ -44,7 +44,7 @@ The secondary part will be the right part for vertical orientation and bottom pa
 #### bP.Value
 Method to set or get the function for the value (metric) for each element of the data array. The value returned by the ```value``` function is summed up for each primary and secondary keys to determine the edge size.
 
-    var myBp = dviz.bP()
+    var myBp = viz.bP()
         .data([['x','A',5],['x'.'B',6]])
         .value(function(d){ return d[2]})
 
@@ -59,26 +59,28 @@ Method to get or set the height of the chart. Default is 600 pixels.
 #### bP.barSize()
 Method to get or set the size of the bars. This will be the width of the bars for vertical orientation and height of the bars for horizontal orientation. Default is 35 pixels.
 
-#### bP.min
+#### bP.min()
 The min height (for vertical orientation) or width (for horizontal orientation) of each bar. Default is 0. This useful when labeling the bars as it will make sure that there will be room for label even if it's frequency/metric is 0. 
 
-#### bP.orient
-Get or set the orientation of the chart, must be one of 'vertical" or "horizontal". Default is vertical.
+#### bP.orient()
+Get or set the orientation of the chart, must be one of "vertical" or "horizontal". Default is "vertical".
 
-#### bP.pad
-Padding between bars.
+#### bP.pad()
+Get or set the padding between bars. Useful to see the border's of bars. Default is 0;
 
-#### bP.duration
-The duration for the transition on hover.
+#### bP.duration()
+Get or set the duration for the transition on hover.Default is 500.
 
-#### bP.edgeOpacity
-The opacity level for the edges.
+#### bP.edgeOpacity()
+Get or est the opacity level for the edges. Default is .4;
 
-#### bP.bars
-Function that returns the mainBars, subBars, and edges used to draw the parts and edges.
+#### bP.bars()
+When called with no argument, the method returns an object like ```{mainBars:, subBars:, and edges:}``` which is used to draw the parts and edges.
+
+    console.log(viz.bP().data([['x','a',5],['x','b',3],['y','a',2],['y','b',1]]).bars())
 
 #### bP.mouseover
-The mouseover function used to transition on hover.
+The mouseover function used to transition on hover. Can be used to transition multiple biPartite charts upon hover on any one (see [Example ||]:[http://bl.ocks.org/NPashaP/fcb09e2cddbe104e209f457d44f166ca]).
 
 #### bP.mouseout
-The mouseout function used to transition when mouse exits.
+The mouseout function used to transition on exiting a bar. Can be used to transition multiple biPartite charts upon hover on any one (see [Example ||]:[http://bl.ocks.org/NPashaP/fcb09e2cddbe104e209f457d44f166ca]).
