@@ -14,19 +14,41 @@ Method to get or set the the data which should be an array of array's or an arra
 Method to set or get the function for determining the fill color of each edge.
 
     var myBp = dviz.bP()
-        .data([['x','A',5],['x'.'B',6]])
+        .data([['x','A',5],['y'.'B',6]])
         .fill(function(d){ return {'x':'red','y':'blue'}[d.primary];))
 
 The fill function will be passed an object ```{primary:,secondary:,...}``` to return a color for it.
 
 #### bP.keyPrimary
-Function for the primary part.
+Method to set or get the function for the primary part for each member of the data array.
+
+    var myBp = dviz.bP()
+        .data([['x','A',5],['x'.'B',6]])
+        .keyPrimary(function(d){ return d[1]})
+
+The default ```keyPrimary``` function is ```d=>d[0]```.
+
+The primary part will the left part for vertical orientation and top part for horizontal orientation.
 
 #### bP.keySecondary
-Function for the secondary part.
+Method to set or get the function for the secondary part for each member of the data array.
+
+    var myBp = dviz.bP()
+        .data([['x','A',5],['x'.'B',6]])
+        .keySecondary(function(d){ return d[0]})
+
+The default ```keySecondary``` function is ```d=>d[1]```.
+
+The secondary part will the right part for vertical orientation and bottom part for horizontal orientation.
 
 #### bP.Value
-Function for the metric.
+Method to set or get the function for the value (metric) for each element of the data array. The value returned by the ```value``` function is summed up for each primary and secondary keys to determine the edge size.
+
+    var myBp = dviz.bP()
+        .data([['x','A',5],['x'.'B',6]])
+        .value(function(d){ return d[2]})
+
+The default ```value``` function is ```d=>d[2]```.
 
 #### bP.width
 The width of the chart.
