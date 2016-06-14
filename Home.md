@@ -3,10 +3,12 @@
 
 
 ### biPartite
-The biPartite visualization is an extension of bar charts in the sense that it allows visualization of a metric by two variables. The visualization shows the uni-variate metrics (the two parts) and also the bi-variate metrics (the edges between the parts. Hovering over any of the parts transitions the graph by filtering on that part.
+The biPartite visualization is an extension of bar charts in the sense that it allows visualization of a metric by two variables. The visualization shows the uni-variate metrics for two variables (the two parts) and also the bi-variate metrics (the edges between the parts). Hovering over any of the parts transitions the graph by filtering on that part.
 
 #### bP.data
-Used to set the data.
+Method to get or set the the data which should be an array of array's or an array of objects. When called with no argument the method returns the data already set.  
+
+    var myBp = dviz.bP().data([['x','A',5],['x'.'B',6]])
 
 #### bP.fill
 function returning the color to be used for filling.
