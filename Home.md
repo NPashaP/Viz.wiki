@@ -11,7 +11,11 @@ Method to get or set the the data which should be an array of array's or an arra
     var myBp = dviz.bP().data([['x','A',5],['x'.'B',6]])
 
 #### bP.fill
-function returning the color to be used for filling.
+Method to set or get the function for determining the fill color of each edge.
+
+    var myBp = dviz.bP()
+        .data([['x','A',5],['x'.'B',6]])
+        .fill(function(d){ return {'x':'red','y':'blue'}[d.primary];))
 
 #### bP.keyPrimary
 Function for the primary part.
