@@ -28,7 +28,7 @@ Method to set or get the function for the primary part for each member of the da
 
 The default ```keyPrimary``` function is ```d=>d[0]```.
 
-The primary part will the left part for vertical orientation and top part for horizontal orientation.
+The primary part will be the left part for vertical orientation and top part for horizontal orientation.
 
 #### bP.keySecondary
 Method to set or get the function for the secondary part for each member of the data array.
@@ -39,7 +39,7 @@ Method to set or get the function for the secondary part for each member of the 
 
 The default ```keySecondary``` function is ```d=>d[1]```.
 
-The secondary part will the right part for vertical orientation and bottom part for horizontal orientation.
+The secondary part will be the right part for vertical orientation and bottom part for horizontal orientation.
 
 #### bP.Value
 Method to set or get the function for the value (metric) for each element of the data array. The value returned by the ```value``` function is summed up for each primary and secondary keys to determine the edge size.
@@ -50,20 +50,20 @@ Method to set or get the function for the value (metric) for each element of the
 
 The default ```value``` function is ```d=>d[2]```.
 
-#### bP.width
-The width of the chart.
+#### bP.width()
+Method to get or set the width of the chart. Default is 400 pixels.
 
-#### bP.height
-The height of the chart
+#### bP.height()
+Method to get or set the height of the chart. Default is 600 pixels.
 
-#### bP.barSize
-The size of the bars.
+#### bP.barSize()
+Method to get or set the size of the bars. This will be the width of the bars for vertical orientation and height of the bars for horizontal orientation. Default is 35 pixels.
 
 #### bP.min
-The min height/width of each bar.
+The min height (for vertical orientation) or width (for horizontal orientation) of each bar. Default is 0. This useful when labeling the bars as it will make sure that there will be room for label even if it's frequency/metric is 0. 
 
 #### bP.orient
-The orientation of the chart.
+Get or set the orientation of the chart, must be one of 'vertical" or "horizontal". Default is vertical.
 
 #### bP.pad
 Padding between bars.
