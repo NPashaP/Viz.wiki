@@ -80,7 +80,7 @@ When called with no argument, the method returns an object like ```{mainBars:, s
     console.log(viz.bP().data([['x','a',5],['x','b',3],['y','a',2],['y','b',1]]).bars())
 
 #### bP.mouseover
-The mouseover function used to transition on hover. Can be used to transition multiple biPartite charts upon hover on any one (see [Example ||]:[http://bl.ocks.org/NPashaP/fcb09e2cddbe104e209f457d44f166ca]).
+The mouseover function used to transition on hover. Can be used to transition multiple biPartite charts upon hover on any one (see [Example II](http://bl.ocks.org/NPashaP/fcb09e2cddbe104e209f457d44f166ca)).
 
 #### bP.mouseout
-The mouseout function used to transition on exiting a bar. Can be used to transition multiple biPartite charts upon hover on any one (see [Example ||]:[http://bl.ocks.org/NPashaP/fcb09e2cddbe104e209f457d44f166ca]).
+The mouseout function used to transition on exiting a bar. Can be used to transition multiple biPartite charts upon hover on any one (see [Example ||](http://bl.ocks.org/NPashaP/fcb09e2cddbe104e209f457d44f166ca)).
