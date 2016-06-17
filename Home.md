@@ -1,6 +1,7 @@
 ## Layouts
 * biPartite
 
+[biPartite Example](http://bl.ocks.org/NPashaP/cd80ab54c52f80c4d84cad0ba9da72c2)
 
 ### biPartite
 The biPartite visualization is an extension of bar charts in the sense that it allows visualization of a metric by two variables. The visualization shows the uni-variate metrics for two variables (the two parts) and also the bi-variate metrics (the edges between the parts). Hovering over any of the parts transitions the graph by filtering on that part.
