@@ -73,7 +73,7 @@ Get or set the duration for the transition on hover.Default is 500.
 Get or est the opacity level for the edges. Default is .4;
 
 ### bP.bars
-When called with no argument, the method returns an object like ```{mainBars:, subBars:, and edges:}``` which is used to draw the parts and edges.
+When called with no argument, the method returns an object like ```{mainBars:[], subBars:[], edges:[]}``` which is used to draw the parts and edges.
 
     console.log(viz.bP().data([['x','a',5],['x','b',3],['y','a',2],['y','b',1]]).bars())
 
@@ -85,17 +85,20 @@ The mouseout function used to transition on exiting a bar. Can be used to transi
 
 ## Gauge
 
-### gg.scale
-
 ### gg.innerRadius
+Gets or sets the radius of the small circle under the needle. Default value is 20.
 
 ### gg.outerRadius
+Gets or sets the radius of face of the gauge. Default value is 150.
 
 ### gg.angleOffset
+Gets or sets the offset angle for the starting and ending angles. For example when this value is set to 0, the gauge scale will be cover 360 degrees and when set to Math.PI/2, the gauge scale will cover only top half. Default value is 0.7.
 
 ### gg.labelLocation
+Gets or sets the percentage of the outer radius where the tick labels to be place. The radius for the label will be labelLocation times outerRadius. Default is .7.
 
 ### gg.ticks
+Gets or sets the tick positions as an array. Default is ```d3.range(0,101,2)```.
 
 ### gg.majorTicks
 
