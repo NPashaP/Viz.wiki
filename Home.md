@@ -99,7 +99,7 @@ Gets or sets the offset angle for the starting and ending angles. For example wh
 Default value is 0.7.
 
 ### gg.labelLocation
-Gets or sets the percentage of the outer radius where the tick labels to be place. The radius for the label will be labelLocation times outerRadius. 
+Gets or sets the percentage of the outer radius where the tick labels to be place. The radius for the label location will be labelLocation times outerRadius. 
 
 Default is 0.7.
 
@@ -114,32 +114,65 @@ Gets or sets the function used to selec the major ticks from ticks.
 Default is ```function(d){ return d%10===0 }```
 
 ### gg.minorTickStart
+Gets/sets the percentage of the outerRadius where the minor ticks start.
+
+Default is 0.9.
 
 ### gg.minorTickEnd
+Gets/sets the percentage of the outerRadius where the minor ticks end.
+
+Default is 0.95.
 
 ### gg.majorTickStart
+Gets/sets the percentage of the outerRadius where the major ticks start.
+
+Default is 0.82.
 
 ### gg.majorTickEnd
+Gets/sets the percentage of the outerRadius where the major ticks end.
+
+Default is 0.95.
 
 ### gg.needleColor
+Gets/set the fill color for the needle.
+
+Default is #de2c2c.
 
 ### gg.innerFaceColor
+Gets/set the fill color for the small circle under the needle in the center.
 
-### gg.tickColor
+Default is #999999.
 
 ### gg.faceColor
+Gets/set the fill color for the face (big disc) of the gauge.
+
+Default is #666666.
 
 ### gg.domain
+Gets/sets the domain of values. Must be an array of length 2 of the form ```[low, high]```.
+
+Default is ```[0,100]``` .
 
 ### gg.duration
+Gets/set the duration in milliseconds for transitioning the needle.
+
+Default is 500.
 
 ### gg.ease
+The ease method to be used for transitioning the needle. Must be one of the options from [d3.ease](https://github.com/d3/d3-3.x-api-reference/blob/master/Transitions.md#d3_ease).
+
+Default is 'cubicInOut'.
 
 ### gg.value
+Gets/set the value where the needle to be shown when it is initially drawn.
+
+Default is the midpoint of the domain.
 
 ### gg.defs
+Creates the defs needed for the gradients in the svg. After creating the gg, the defs will have to be created in the SVG before drawing the gauge. The first parameter is the svg element and second parameter is a number used to identify the defs uniquely. If there are multiple gauges with different colors, then the id used for them should be distinct. 
 
 ### gg.setNeedle
+Moves the needle to the given value.
 
 ## Chord
 
