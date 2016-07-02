@@ -89,18 +89,29 @@ The mouseout function used to transition on exiting a bar. Can be used to transi
 Gets or sets the radius of the small circle under the needle. Default value is 20.
 
 ### gg.outerRadius
-Gets or sets the radius of face of the gauge. Default value is 150.
+Gets or sets the radius of face of the gauge. 
+
+Default value is 150.
 
 ### gg.angleOffset
-Gets or sets the offset angle for the starting and ending angles. For example when this value is set to 0, the gauge scale will be cover 360 degrees and when set to Math.PI/2, the gauge scale will cover only top half. Default value is 0.7.
+Gets or sets the offset angle for the starting and ending angles. For example when this value is set to 0, the gauge scale will be cover 360 degrees and when set to Math.PI/2, the gauge scale will cover only top half. 
+
+Default value is 0.7.
 
 ### gg.labelLocation
-Gets or sets the percentage of the outer radius where the tick labels to be place. The radius for the label will be labelLocation times outerRadius. Default is .7.
+Gets or sets the percentage of the outer radius where the tick labels to be place. The radius for the label will be labelLocation times outerRadius. 
+
+Default is 0.7.
 
 ### gg.ticks
-Gets or sets the tick positions as an array. Default is ```d3.range(0,101,2)```.
+Gets or sets the tick positions as an array. 
+
+Default is ```d3.range(0,101,2)```.
 
 ### gg.majorTicks
+Gets or sets the function used to selec the major ticks from ticks.
+
+Default is ```function(d){ return d%10===0 }```
 
 ### gg.minorTickStart
 
