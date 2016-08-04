@@ -196,8 +196,6 @@ Moves the needle to the given value.
 
 ## ch.labelPadding
 
-## ch.labelOrientThreshold
-
 ## ch.sort
 
 ## ch.startAngle
